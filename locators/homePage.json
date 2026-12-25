@@ -1,0 +1,6 @@
+{
+  "categoriesHeader": "#cat",
+  "categoryLinks": ".list-group a.list-group-item:not(#cat)",
+  "categoryLinkRole": "link",
+  "productTitles": "#tbodyid .card-title"
+}

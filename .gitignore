@@ -1,0 +1,16 @@
+
+# SpurQuality — contains a live credential
+.vscode/mcp.json
+
+# SpurQuality — contains a live credential
+.mcp.json
+
+# Node / Playwright
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.playwright-mcp/
+cucumber-report/
+videos/

@@ -1,0 +1,12 @@
+{
+  "baseURL": "https://www.demoblaze.com",
+  "browser": "chromium",
+  "headed": false,
+  "retries": 0,
+  "timeouts": {
+    "test": 60000,
+    "expect": 10000,
+    "action": 15000,
+    "navigation": 30000
+  }
+}

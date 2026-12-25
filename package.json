@@ -1,0 +1,31 @@
+{
+  "name": "qe-bootcamp-kaveri",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --tags @smoke",
+    "test:headed": "cross-env HEADED=true cucumber-js",
+    "test:qa": "cross-env TEST_ENV=qa cucumber-js",
+    "test:stage": "cross-env TEST_ENV=stage cucumber-js",
+    "test:prod": "cross-env TEST_ENV=prod cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kaveri222/qe-bootcamp-kaveri.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kaveri222/qe-bootcamp-kaveri/issues"
+  },
+  "homepage": "https://github.com/Kaveri222/qe-bootcamp-kaveri#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.66.1",
+    "cross-env": "^10.1.0"
+  }
+}

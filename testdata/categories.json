@@ -1,0 +1,12 @@
+{
+  "Home page loads": {
+    "title": "STORE"
+  },
+  "All categories are displayed": {
+    "header": "CATEGORIES",
+    "categories": ["Phones", "Laptops", "Monitors"]
+  },
+  "Each category is visible": {
+    "categories": ["Phones", "Laptops", "Monitors"]
+  }
+}
