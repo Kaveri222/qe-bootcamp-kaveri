@@ -12,6 +12,14 @@ class CustomWorld extends World {
   page;
   /** @type {import('../pages/HomePage').HomePage} */
   homePage;
+  /** @type {import('../pages/Header').Header} */
+  header;
+  /** @type {import('../pages/ProductPage').ProductPage} */
+  productPage;
+  /** @type {import('../pages/CartPage').CartPage} */
+  cartPage;
+  /** @type {{ username: string, password: string } | undefined} created by the login scenario */
+  user;
   /** @type {Record<string, any>} this scenario's entry from testdata/ */
   data;
 }

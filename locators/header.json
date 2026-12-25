@@ -1,0 +1,9 @@
+{
+  "loginLink": "#login2",
+  "welcome": "#nameofuser",
+  "logoutLink": "#logout2",
+  "cartLink": "#cartur",
+  "loginModal": "#logInModal",
+  "loginUsername": "#loginusername",
+  "loginPassword": "#loginpassword"
+}

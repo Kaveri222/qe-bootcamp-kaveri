@@ -1,5 +1,6 @@
 {
   "baseURL": "https://www.demoblaze.com",
+  "apiURL": "https://api.demoblaze.com",
   "browser": "chromium",
   "headed": false,
   "retries": 0,

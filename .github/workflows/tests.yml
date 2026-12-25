@@ -46,12 +46,13 @@ jobs:
       - name: Run smoke tests
         run: npm run test:smoke
 
-      - name: Upload reports and videos
+      - name: Upload reports, traces and videos
         if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: test-results-${{ env.TEST_ENV }}-${{ env.BROWSER }}
           path: |
             cucumber-report/
+            traces/
             videos/*.webm
           retention-days: 14
