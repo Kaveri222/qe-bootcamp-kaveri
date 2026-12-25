@@ -3,6 +3,7 @@
 //   BROWSER  = chromium | firefox | webkit | chrome | msedge
 //   HEADED   = true | false
 //   BASE_URL = overrides the environment's URL
+//   API_URL  = overrides the environment's API URL
 //   RETRIES  = times to rerun a failed test (default: 2 on CI, else the environment's value)
 const fs = require('fs');
 const path = require('path');
@@ -40,5 +41,6 @@ module.exports = {
   browser,
   ...BROWSERS[browser],
   baseURL: process.env.BASE_URL || settings.baseURL,
+  apiURL: process.env.API_URL || settings.apiURL,
   headed: process.env.HEADED ? process.env.HEADED === 'true' : settings.headed,
 };

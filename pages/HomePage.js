@@ -17,6 +17,18 @@ class HomePage {
   }
 
   /** @param {string} name the link text of the category */
+  async filterBy(name) {
+    // Wait for the unfiltered list first, so it cannot arrive after the filtered one.
+    await this.productTitles.first().waitFor();
+    await this.category(name).click();
+  }
+
+  /** @param {string} name the product title */
+  async openProduct(name) {
+    await this.productTitles.getByRole('link', { name, exact: true }).click();
+  }
+
+  /** @param {string} name the link text of the category */
   category(name) {
     const role = /** @type {'link'} */ (locators.categoryLinkRole);
     return this.page.getByRole(role, { name, exact: true });

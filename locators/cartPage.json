@@ -1,0 +1,18 @@
+{
+  "rows": "#tbodyid tr",
+  "total": "#totalp",
+  "placeOrder": "Place Order",
+  "orderModal": "#orderModal",
+  "purchase": "Purchase",
+  "fields": {
+    "name": "#name",
+    "country": "#country",
+    "city": "#city",
+    "card": "#card",
+    "month": "#month",
+    "year": "#year"
+  },
+  "confirmation": ".sweet-alert.visible",
+  "confirmationTitle": "h2",
+  "confirmationDetails": "p.lead"
+}
