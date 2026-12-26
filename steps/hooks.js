@@ -7,6 +7,7 @@ const { HomePage } = require('../pages/HomePage');
 const { Header } = require('../pages/Header');
 const { ProductPage } = require('../pages/ProductPage');
 const { CartPage } = require('../pages/CartPage');
+const { ContactPage } = require('../pages/ContactPage');
 const { getTestData } = require('../support/testData');
 
 // Environment, browser and timeouts come from config/.
@@ -41,6 +42,7 @@ Before(async function ({ pickle }) {
   this.header = new Header(this.page);
   this.productPage = new ProductPage(this.page);
   this.cartPage = new CartPage(this.page);
+  this.contactPage = new ContactPage(this.page);
 });
 
 After(async function ({ result, pickle }) {
@@ -50,7 +52,7 @@ After(async function ({ result, pickle }) {
   }
 
   // One name for this attempt's trace and video.
-  const name = `${pickle.name.replace(/[^a-z0-9]+/gi, '-')}-${Date.now()}`;
+  const name = `${pickle.name.replace(/[^a-z0-9]+/gi, '-')}-${config.browser}-${Date.now()}`;
 
   // Open with: npx playwright show-trace traces/<file>.zip
   await this.context?.tracing.stop(failed ? { path: path.join('traces', `${name}.zip`) } : {});

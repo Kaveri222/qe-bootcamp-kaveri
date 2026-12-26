@@ -1,0 +1,8 @@
+{
+  "Automated - DMKD-TC-001: Verify visitor can send a message with all fields valid": {
+    "email": "qa.user@example.com",
+    "name": "Test User",
+    "message": "Is this phone unlocked?",
+    "confirmation": "Thanks for the message!!"
+  }
+}

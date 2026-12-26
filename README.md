@@ -8,7 +8,7 @@ Needs Node.js (CI uses version 24).
 
 ```bash
 npm ci
-npx playwright install chromium
+npx playwright install chromium firefox
 ```
 
 ## Running the tests
@@ -27,13 +27,18 @@ Each environment has a file in `config/`. These environment variables override i
 | Variable | Values |
 |---|---|
 | `TEST_ENV` | `qa` (default), `stage`, `prod` |
-| `BROWSER` | `chromium`, `firefox`, `webkit`, `chrome`, `msedge` |
+| `BROWSER` | `chromium`, `firefox`, `webkit`, `chrome`, `msedge`, or several separated by commas |
 | `HEADED` | `true`, `false` |
 | `BASE_URL` | The site's URL |
 | `API_URL` | The site's API URL |
-| `RETRIES` | Times to rerun a failed scenario (2 on CI by default) |
+| `RETRIES` | Times to rerun a failed scenario (1 by default) |
+| `WORKERS` | Scenarios run at the same time (1 by default) |
 
-All three environments currently point to the same public site. They differ only in timeouts.
+All three environments currently point to the same public site. They differ in timeouts and browsers.
+
+### Several browsers
+
+List them in the environment file, for example `"browser": "chromium,firefox"`. The `npm` commands run all the scenarios in each browser in turn, write each report to `cucumber-report/<browser>/` and fail if any browser fails. Running `npx cucumber-js` directly uses only the first browser.
 
 ## Layout
 

@@ -18,6 +18,10 @@ class CustomWorld extends World {
   productPage;
   /** @type {import('../pages/CartPage').CartPage} */
   cartPage;
+  /** @type {import('../pages/ContactPage').ContactPage} */
+  contactPage;
+  /** @type {string | undefined} text of the alert shown after sending a message */
+  alertMessage;
   /** @type {{ username: string, password: string } | undefined} created by the login scenario */
   user;
   /** @type {Record<string, any>} this scenario's entry from testdata/ */

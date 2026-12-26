@@ -4,12 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cucumber-js",
-    "test:smoke": "cucumber-js --tags @smoke",
-    "test:headed": "cross-env HEADED=true cucumber-js",
-    "test:qa": "cross-env TEST_ENV=qa cucumber-js",
-    "test:stage": "cross-env TEST_ENV=stage cucumber-js",
-    "test:prod": "cross-env TEST_ENV=prod cucumber-js"
+    "test": "node scripts/run-tests.js",
+    "test:smoke": "node scripts/run-tests.js --tags @smoke",
+    "test:headed": "cross-env HEADED=true node scripts/run-tests.js",
+    "test:qa": "cross-env TEST_ENV=qa node scripts/run-tests.js",
+    "test:stage": "cross-env TEST_ENV=stage node scripts/run-tests.js",
+    "test:prod": "cross-env TEST_ENV=prod node scripts/run-tests.js"
   },
   "repository": {
     "type": "git",

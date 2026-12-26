@@ -1,4 +1,4 @@
-const { Given, Then } = require('@cucumber/cucumber');
+const { Given, When, Then } = require('@cucumber/cucumber');
 const { expect } = require('../support/expect');
 
 Given('I am on the Demoblaze home page', async function () {
@@ -22,4 +22,12 @@ Then('every category should be visible', async function () {
   for (const name of this.data.categories) {
     await expect(this.homePage.category(name)).toBeVisible();
   }
+});
+
+When('I filter the products by category', async function () {
+  await this.homePage.filterBy(this.data.category);
+});
+
+Then("I should see only that category's products", async function () {
+  await expect(this.homePage.productTitles).toHaveText(this.data.products);
 });
