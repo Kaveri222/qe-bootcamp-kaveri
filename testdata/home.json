@@ -1,4 +1,22 @@
 {
+  "Home page loads": {
+    "title": "STORE"
+  },
+  "All categories are displayed": {
+    "header": "CATEGORIES",
+    "categories": [
+      "Phones",
+      "Laptops",
+      "Monitors"
+    ]
+  },
+  "Each category is visible": {
+    "categories": [
+      "Phones",
+      "Laptops",
+      "Monitors"
+    ]
+  },
   "Filtering by Phones": {
     "category": "Phones",
     "products": [
@@ -24,25 +42,9 @@
   },
   "Filtering by Monitors": {
     "category": "Monitors",
-    "products": ["Apple monitor 24", "ASUS Full HD"]
-  },
-  "A registered shopper can log in": {
-    "usernamePrefix": "qe"
-  },
-  "A product can be added to the cart": {
-    "product": "Samsung galaxy s6",
-    "price": "360"
-  },
-  "A shopper can place an order": {
-    "product": "Samsung galaxy s6",
-    "price": "360",
-    "order": {
-      "name": "Test Shopper",
-      "country": "Testland",
-      "city": "Testville",
-      "card": "4111111111111111",
-      "month": "12",
-      "year": "2030"
-    }
+    "products": [
+      "Apple monitor 24",
+      "ASUS Full HD"
+    ]
   }
 }

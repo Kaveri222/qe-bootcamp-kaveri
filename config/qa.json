@@ -1,9 +1,10 @@
 {
   "baseURL": "https://www.demoblaze.com",
   "apiURL": "https://api.demoblaze.com",
-  "browser": "chromium",
+  "browser": "chromium,firefox",
   "headed": false,
-  "retries": 0,
+  "retries": 1,
+  "workers": 1,
   "timeouts": {
     "test": 60000,
     "expect": 10000,

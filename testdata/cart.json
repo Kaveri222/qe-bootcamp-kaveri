@@ -1,0 +1,14 @@
+{
+  "A shopper can place an order": {
+    "product": "Samsung galaxy s6",
+    "price": "360",
+    "order": {
+      "name": "Test Shopper",
+      "country": "Testland",
+      "city": "Testville",
+      "card": "4111111111111111",
+      "month": "12",
+      "year": "2030"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "contactLink": "#navbarExample a[data-target=\"#exampleModal\"]",
+  "modal": "#exampleModal",
+  "email": "#recipient-email",
+  "name": "#recipient-name",
+  "message": "#message-text",
+  "sendButton": "#exampleModal .modal-footer .btn-primary",
+  "closeButton": "#exampleModal .modal-footer .btn-secondary"
+}
